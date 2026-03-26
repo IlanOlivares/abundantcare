@@ -1118,20 +1118,15 @@
 
     @media (max-width: 640px) {
       .container {
-        width: min(calc(100% - 20px), var(--max));
+        width: min(calc(100% - 28px), var(--max));
       }
 
       section {
-        padding: 70px 0;
+        padding: 84px 0;
       }
 
-      .header-inner {
-        min-height: var(--header-h);
-      }
-
-      .brand img,
-      .footer-brand img {
-        height: 24px;
+      .hero-inner {
+        padding: 88px 0 80px;
       }
 
       .hero-copy p,
@@ -1142,31 +1137,146 @@
         font-size: 16px;
       }
 
-      .resource-band,
-      .support-banner {
-        padding: 20px;
+      .hero-copy p {
+        font-size: 17px;
+        line-height: 1.6;
       }
 
       .quick-nav-wrap {
-        margin-top: 18px;
+        margin-top: 22px;
       }
 
       .quick-nav {
-        padding: 14px;
+        padding: 18px;
+        gap: 14px;
+        border-radius: 22px;
       }
 
-      .care-card-media,
-      .step-media,
+      .quick-links {
+        gap: 12px;
+      }
+
+      .chip {
+        padding: 14px 18px;
+        font-size: 15px;
+      }
+
+      .section-head {
+        gap: 14px;
+        margin-bottom: 26px;
+      }
+
+      .section-head p {
+        line-height: 1.6;
+      }
+
+      .decision-card,
+      .simple-card {
+        padding: 22px;
+        border-radius: 22px;
+      }
+
+      .decision-card p,
+      .simple-card p {
+        font-size: 15px;
+        line-height: 1.6;
+      }
+
+      .care-card {
+        border-radius: 22px;
+      }
+
+      .care-card-media {
+        min-height: 240px;
+        padding: 20px;
+      }
+
+      .care-card-media h3 {
+        font-size: 28px;
+      }
+
+      .care-card-body {
+        padding: 20px;
+        gap: 14px;
+      }
+
+      .card-footer {
+        padding-top: 12px;
+      }
+
+      .step-media {
+        min-height: 220px;
+      }
+
+      .step-body {
+        padding: 20px;
+      }
+
+      .step-body h3 {
+        font-size: 26px;
+      }
+
+      .resource-band {
+        padding: 22px;
+        border-radius: 26px;
+      }
+
       .resource-card {
-        min-height: 210px;
+        min-height: 240px;
+        border-radius: 22px;
       }
 
       .resource-content {
+        padding: 20px;
         max-width: 100%;
       }
 
+      .resource-content h3 {
+        font-size: 26px;
+      }
+
+      .support-banner {
+        padding: 24px;
+        border-radius: 26px;
+        gap: 18px;
+      }
+
+      .support-banner h2 {
+        font-size: 36px;
+        line-height: 1;
+      }
+
+      .faq-list {
+        gap: 12px;
+      }
+
+      details {
+        padding: 0 18px;
+        border-radius: 16px;
+      }
+
+      summary {
+        padding: 18px 0;
+        font-size: 16px;
+      }
+
+      details p {
+        font-size: 15px;
+        line-height: 1.6;
+      }
+
       .footer-panel {
-        padding: 60px 0;
+        padding: 64px 0;
+      }
+
+      .footer-inner {
+        padding: 22px 0;
+        gap: 16px;
+      }
+
+      .brand img,
+      .footer-brand img {
+        height: 24px;
       }
     }
   </style>
@@ -1453,10 +1563,10 @@
           </article>
 
           <article class="step-card">
-            <div class="step-media" style="background-image:url('https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="step-media" style="background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80')"></div>
             <div class="step-body">
-              <h3>Growth Track</h3>
-              <p>Learn more about Abundant, discover your purpose, and find where you belong.</p>
+              <h3>Next Steps</h3>
+              <p>Learn more about Abundant, discover your purpose, and find where you belong as you take your next step.</p>
               <a class="btn btn-primary" href="#support-banner">Start here</a>
             </div>
           </article>
@@ -1471,7 +1581,7 @@
           </article>
 
           <article class="step-card">
-            <div class="step-media" style="background-image:url('https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="step-media" style="background-image:url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1400&q=80')"></div>
             <div class="step-body">
               <h3>Giving</h3>
               <p>Partner with the mission of the church and help make an eternal impact through generosity.</p>
@@ -1504,7 +1614,7 @@
               </div>
             </article>
 
-            <article class="resource-card" style="background-image:url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1600&q=80')">
+            <article class="resource-card" style="background-image:url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1600&q=80')">
               <div class="resource-content">
                 <h3>Care Resources</h3>
                 <p>Explore additional support options and trusted next steps for times when you need a little extra help.</p>
